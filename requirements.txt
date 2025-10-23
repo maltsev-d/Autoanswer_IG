@@ -1,0 +1,8 @@
+instagrapi
+openpyxl
+apscheduler
+aiogram==3.12.*
+python-dotenv
+scheduler
+pillow
+instagrapi
